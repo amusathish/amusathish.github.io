@@ -23,6 +23,13 @@ const profile = {
     "Before moving into development I spent about 8 years teaching computer science at university level, which shaped how I communicate, mentor and break down complex problems.",
     "I am currently expanding into data analysis, Python, Docker/Kubernetes and DevOps.",
   ],
+   // Image shown in the "Beyond code" section (file sits next to index.html).
+  interests: {
+    image: "interests.png",
+    alt: "Collage of me coding, performing Bharatanatyam, doing yoga and running",
+    text: "Outside of work I practise yoga, perform Bharatanatyam and run. They keep me balanced, focused and curious, and the same discipline carries into how I write code.",
+    caption: "Code · Dance · Breathe · Run",
+  },
   skills: {
     "Back end": ["C#", "LINQ", ".NET MVC", "Entity Framework", "REST APIs"],
     "Front end": ["TypeScript", "JavaScript", "jQuery", "Angular", "HTML/CSS"],
